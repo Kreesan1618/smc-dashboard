@@ -1,34 +1,34 @@
 {
-  "scan_time": "15 Dec 2026 \u00b7 18:00 UTC",
+  "scan_time": "15 Dec 2026 \u00b7 19:00 UTC",
   "market_status": [
     {
-      "symbol": "ETHUSDT",
-      "symbol_name": "ETH",
-      "price": 1394.33,
+      "symbol": "DOGEUSDT",
+      "symbol_name": "DOGE",
+      "price": 0.0451,
       "trend": "\ud83d\udd34 \u25bc"
     },
     {
-      "symbol": "BTCUSDT",
-      "symbol_name": "BTC",
-      "price": 45136.78,
+      "symbol": "ETHUSDT",
+      "symbol_name": "ETH",
+      "price": 1404.61,
       "trend": "\ud83d\udd34 \u25bc"
     },
     {
       "symbol": "BNBUSDT",
       "symbol_name": "BNB",
-      "price": 433.3,
+      "price": 435.88,
+      "trend": "\ud83d\udd34 \u25bc"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "symbol_name": "BTC",
+      "price": 45378.71,
       "trend": "\ud83d\udd34 \u25bc"
     },
     {
       "symbol": "SOLUSDT",
       "symbol_name": "SOL",
-      "price": 55.5,
-      "trend": "\ud83d\udd34 \u25bc"
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "symbol_name": "DOGE",
-      "price": 0.04462,
+      "price": 55.9,
       "trend": "\ud83d\udd34 \u25bc"
     }
   ],
@@ -38,16 +38,16 @@
       "symbol_name": "SOL",
       "direction": "LONG",
       "entry": 56.44,
-      "current": 55.52,
+      "current": 55.91,
       "tp": 564.4,
       "sl": 0.5644,
       "qty": 4.452463,
-      "unrealized_pct": -1.63,
-      "unrealized_pnl": -4.1,
+      "unrealized_pct": -0.94,
+      "unrealized_pnl": -2.36,
       "entry_time": "2026-12-05 12:01:01",
       "config": "ST Aggressive",
       "st_line": 53.477000000000004,
-      "st_distance_pct": 3.68,
+      "st_distance_pct": 4.35,
       "st_exit_pnl": -13.19,
       "st_exit_pnl_pct": -5.25
     },
@@ -56,16 +56,16 @@
       "symbol_name": "BTC",
       "direction": "LONG",
       "entry": 47428.06,
-      "current": 45146.77,
+      "current": 45377.3,
       "tp": 474280.6,
       "sl": 474.28,
       "qty": 0.019719,
-      "unrealized_pct": -4.81,
-      "unrealized_pnl": -44.98,
+      "unrealized_pct": -4.32,
+      "unrealized_pnl": -40.44,
       "entry_time": "2026-12-08 00:01:05",
       "config": "ST Balanced",
       "st_line": 44379.05428571429,
-      "st_distance_pct": 1.7,
+      "st_distance_pct": 2.2,
       "st_exit_pnl": -60.12,
       "st_exit_pnl_pct": -6.43
     },
@@ -74,16 +74,16 @@
       "symbol_name": "ETH",
       "direction": "LONG",
       "entry": 1442.96,
-      "current": 1394.57,
+      "current": 1404.12,
       "tp": 14429.6,
       "sl": 14.43,
       "qty": 0.62255,
-      "unrealized_pct": -3.35,
-      "unrealized_pnl": -30.13,
+      "unrealized_pct": -2.69,
+      "unrealized_pnl": -24.18,
       "entry_time": "2026-12-08 00:01:06",
       "config": "ST Balanced",
       "st_line": 1370.75,
-      "st_distance_pct": 1.71,
+      "st_distance_pct": 2.38,
       "st_exit_pnl": -44.95,
       "st_exit_pnl_pct": -5.0
     },
@@ -92,16 +92,16 @@
       "symbol_name": "SOL",
       "direction": "LONG",
       "entry": 59.15,
-      "current": 55.54,
+      "current": 55.9,
       "tp": 591.5,
       "sl": 0.5915,
       "qty": 14.092934,
-      "unrealized_pct": -6.1,
-      "unrealized_pnl": -50.88,
+      "unrealized_pct": -5.49,
+      "unrealized_pnl": -45.8,
       "entry_time": "2026-12-08 00:01:06",
       "config": "ST Balanced",
       "st_line": 53.22571428571428,
-      "st_distance_pct": 4.17,
+      "st_distance_pct": 4.78,
       "st_exit_pnl": -83.49,
       "st_exit_pnl_pct": -10.02
     },
@@ -110,16 +110,16 @@
       "symbol_name": "BNB",
       "direction": "LONG",
       "entry": 450.27,
-      "current": 433.52,
+      "current": 435.91,
       "tp": 4502.7,
       "sl": 4.5027,
       "qty": 2.200766,
-      "unrealized_pct": -3.72,
-      "unrealized_pnl": -36.86,
+      "unrealized_pct": -3.19,
+      "unrealized_pnl": -31.6,
       "entry_time": "2026-12-08 00:01:06",
       "config": "ST Balanced",
       "st_line": 427.24428571428575,
-      "st_distance_pct": 1.45,
+      "st_distance_pct": 1.99,
       "st_exit_pnl": -50.67,
       "st_exit_pnl_pct": -5.11
     },
@@ -128,16 +128,16 @@
       "symbol_name": "DOGE",
       "direction": "LONG",
       "entry": 0.04858,
-      "current": 0.04467,
+      "current": 0.04508,
       "tp": 0.4858,
       "sl": 0.000486,
       "qty": 17543.828335,
-      "unrealized_pct": -8.05,
-      "unrealized_pnl": -68.6,
+      "unrealized_pct": -7.2,
+      "unrealized_pnl": -61.4,
       "entry_time": "2026-12-08 00:01:07",
       "config": "ST Balanced",
       "st_line": 0.0453,
-      "st_distance_pct": -1.41,
+      "st_distance_pct": -0.49,
       "st_exit_pnl": -57.54,
       "st_exit_pnl_pct": -6.75
     },
@@ -146,52 +146,34 @@
       "symbol_name": "DOGE",
       "direction": "SHORT",
       "entry": 0.0458,
-      "current": 0.04467,
+      "current": 0.04508,
       "tp": 0.000458,
       "sl": 4.58,
       "qty": 13929.422292,
-      "unrealized_pct": 2.47,
-      "unrealized_pnl": 15.74,
+      "unrealized_pct": 1.57,
+      "unrealized_pnl": 10.03,
       "entry_time": "2026-12-15 00:01:09",
       "config": "ST Aggressive",
       "st_line": 0.046477000000000004,
-      "st_distance_pct": 4.05,
+      "st_distance_pct": 3.1,
       "st_exit_pnl": -9.43,
       "st_exit_pnl_pct": -1.48
     },
     {
       "symbol": "BTCUSDT",
       "symbol_name": "BTC",
-      "direction": "SHORT",
-      "entry": 45063.62,
-      "current": 45136.78,
-      "tp": 42336.69,
-      "sl": 45745.35,
-      "qty": 0.139003,
-      "unrealized_pct": -0.16,
-      "unrealized_pnl": -10.17,
-      "entry_time": "2026-12-15 15:01:21",
-      "config": "Baseline",
-      "st_line": null,
-      "st_distance_pct": null,
-      "st_exit_pnl": null,
-      "st_exit_pnl_pct": null
-    },
-    {
-      "symbol": "BTCUSDT",
-      "symbol_name": "BTC",
       "direction": "LONG",
       "entry": 45062.89,
-      "current": 45152.25,
+      "current": 45368.06,
       "tp": 450628.9,
       "sl": 450.63,
       "qty": 0.012717,
-      "unrealized_pct": 0.2,
-      "unrealized_pnl": 1.14,
+      "unrealized_pct": 0.68,
+      "unrealized_pnl": 3.88,
       "entry_time": "2026-12-15 16:01:13",
       "config": "ST Aggressive",
       "st_line": 43160.543,
-      "st_distance_pct": 4.41,
+      "st_distance_pct": 4.87,
       "st_exit_pnl": -24.19,
       "st_exit_pnl_pct": -4.22
     },
@@ -200,16 +182,16 @@
       "symbol_name": "ETH",
       "direction": "LONG",
       "entry": 1385.22,
-      "current": 1394.69,
+      "current": 1404.12,
       "tp": 13852.2,
       "sl": 13.85,
       "qty": 0.412643,
-      "unrealized_pct": 0.68,
-      "unrealized_pnl": 3.91,
+      "unrealized_pct": 1.36,
+      "unrealized_pnl": 7.8,
       "entry_time": "2026-12-15 16:01:13",
       "config": "ST Aggressive",
       "st_line": 1328.2100000000003,
-      "st_distance_pct": 4.77,
+      "st_distance_pct": 5.41,
       "st_exit_pnl": -23.52,
       "st_exit_pnl_pct": -4.12
     },
@@ -218,16 +200,16 @@
       "symbol_name": "BNB",
       "direction": "LONG",
       "entry": 431.72,
-      "current": 433.54,
+      "current": 435.8,
       "tp": 4317.2,
       "sl": 4.3172,
       "qty": 1.655063,
-      "unrealized_pct": 0.42,
-      "unrealized_pnl": 3.01,
+      "unrealized_pct": 0.95,
+      "unrealized_pnl": 6.75,
       "entry_time": "2026-12-15 16:01:14",
       "config": "ST Aggressive",
       "st_line": 415.28599999999994,
-      "st_distance_pct": 4.21,
+      "st_distance_pct": 4.71,
       "st_exit_pnl": -27.2,
       "st_exit_pnl_pct": -3.81
     }
@@ -14103,27 +14085,40 @@
       "scan_time": "2026-12-15 05:01:25",
       "exit_time": "2026-12-15 12:00",
       "config": "Baseline"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "symbol_name": "BTC",
+      "direction": "SHORT",
+      "result": "SL_HIT",
+      "entry": "45063.62",
+      "exit_price": "45745.35",
+      "pnl": "-101.71",
+      "pnl_pct": "-1.02",
+      "scan_time": "2026-12-15 15:01:21",
+      "exit_time": "2026-12-15 18:00",
+      "config": "Baseline"
     }
   ],
   "stats": {
     "total": 1078,
-    "open": 11,
+    "open": 10,
     "wins": 311,
-    "losses": 756,
-    "win_rate": 29.14714151827554,
-    "total_pnl": -21229.559999999998
+    "losses": 757,
+    "win_rate": 29.119850187265918,
+    "total_pnl": -21331.27
   },
   "config_comparison": {
     "Baseline": {
-      "trades": 478,
-      "open": 1,
+      "trades": 479,
+      "open": 0,
       "wins": 130,
-      "losses": 348,
-      "win_rate": 27.2,
-      "pnl": -5261.87,
+      "losses": 349,
+      "win_rate": 27.1,
+      "pnl": -5363.58,
       "profit_factor": 0.93,
-      "equity": 4738.13,
-      "risk_per_trade": 94.76
+      "equity": 4636.42,
+      "risk_per_trade": 92.73
     },
     "Long Focus": {
       "trades": 122,
@@ -14203,18 +14198,18 @@
       "symbol": "DOGEUSDT",
       "name": "DOGE",
       "trend": -1,
-      "proximity": 55,
-      "note": "Trend active \u00b7 Structure break"
+      "proximity": 80,
+      "note": "Trend active \u00b7 Structure break \u00b7 Near order block"
     }
   ],
   "account": {
-    "current_equity": -11229.56,
-    "baseline_equity": 4738.13,
+    "current_equity": -11331.27,
+    "baseline_equity": 4636.42,
     "long_focus_equity": 4780.58,
     "scalper_equity": 10000.0,
     "st_aggressive_equity": 1345.6,
     "st_balanced_equity": 7906.13,
-    "risk_per_trade": 94.76,
+    "risk_per_trade": 92.73,
     "rr": "Per-sym",
     "symbol_rr": {
       "BTCUSDT": 4.0,
@@ -14228,7 +14223,7 @@
     "cooldown_until": ""
   },
   "whale_summary": {
-    "last_updated": "15 Dec \u00b7 18:01 UTC",
+    "last_updated": "15 Dec \u00b7 19:01 UTC",
     "consensus": "BULLISH",
     "consensus_pct": 98,
     "long_pct": 98,
@@ -14237,19 +14232,19 @@
       {
         "label": "Whale A",
         "short_addr": "0xb632...73b7",
-        "account_value": 813644,
+        "account_value": 852783,
         "open_count": 1,
         "bias": "LONG",
         "long_pct": 100,
         "short_pct": 0,
-        "unrealized_pnl": -443946,
+        "unrealized_pnl": -404706,
         "top_positions": [
           {
             "coin": "BTC",
             "direction": "LONG",
-            "size_usd": 8124633,
+            "size_usd": 8163874,
             "leverage": 7,
-            "roe_pct": -36.3
+            "roe_pct": -33.1
           }
         ],
         "total_trades": 0,
@@ -14259,38 +14254,38 @@
       {
         "label": "Whale B",
         "short_addr": "0x888e...6d77",
-        "account_value": 1203236,
+        "account_value": 1021153,
         "open_count": 32,
         "bias": "LONG",
         "long_pct": 97,
         "short_pct": 3,
-        "unrealized_pnl": 244880,
+        "unrealized_pnl": 286627,
         "top_positions": [
           {
             "coin": "BTC",
             "direction": "LONG",
-            "size_usd": 9930140,
+            "size_usd": 9524340,
             "leverage": 40,
-            "roe_pct": -28.2
+            "roe_pct": -9.1
           },
           {
             "coin": "STRK",
             "direction": "SHORT",
-            "size_usd": 162911,
+            "size_usd": 168905,
             "leverage": 5,
-            "roe_pct": 118.7
+            "roe_pct": 104.6
           },
           {
             "coin": "TRUMP",
             "direction": "SHORT",
-            "size_usd": 35129,
+            "size_usd": 35634,
             "leverage": 10,
-            "roe_pct": 690.0
+            "roe_pct": 685.6
           }
         ],
         "total_trades": 63,
         "win_rate": 87.3,
-        "avg_return": 44.98
+        "avg_return": 44.67
       },
       {
         "label": "Whale C",
@@ -14304,7 +14299,7 @@
         "top_positions": [],
         "total_trades": 3,
         "win_rate": 33.3,
-        "avg_return": -5.26
+        "avg_return": -5.24
       }
     ]
   },
